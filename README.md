@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Archived: This tool did the job it was built for and is no longer maintained.
+
 # Skeleton Crew
 
 Self-hosted orchestrator that lets coding agents resolve GitHub issues under guardrails enforced in code.
